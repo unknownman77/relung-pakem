@@ -8,7 +8,7 @@
   <meta name="theme-color" content="#2f3a2b">
   <meta property="og:title" content="Relung Villas at Pakem">
   <meta property="og:description" content="Villa dua lantai dengan kolam renang pribadi di lereng Merapi, Yogyakarta.">
-  <meta property="og:image" content="assets/img/deluxe/pool-house.jpg">
+  <meta property="og:image" content="assets/img/hero/pool-house.jpg">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="assets/img/logo-dark.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,9 +20,9 @@
     "@context": "https://schema.org",
     "@type": "LodgingBusiness",
     "name": "Relung Villas at Pakem",
-    "image": "assets/img/deluxe/pool-house.jpg",
+    "image": "assets/img/hero/pool-house.jpg",
     "telephone": "+62 897-7121-244",
-    "priceRange": "IDR 600K – 1,400K",
+    "priceRange": "IDR 600K – 1,600K",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "Jl. Baratan, RT.3/RW.14, Pakisaji, Candibinangun",
@@ -68,10 +68,10 @@
 <!-- ============ HERO ============ -->
 <section class="hero">
   <div class="hero__slides" aria-hidden="true">
-    <div class="hero__slide is-active" style="background-image:url('assets/img/deluxe/pool-house.jpg')"></div>
-    <div class="hero__slide" style="background-image:url('assets/img/superior/bedroom.jpg')"></div>
-    <div class="hero__slide" style="background-image:url('assets/img/deluxe/pool-aerial.jpg')"></div>
-    <div class="hero__slide" style="background-image:url('assets/img/deluxe/rooftop.jpg')"></div>
+    <div class="hero__slide is-active" style="background-image:url('assets/img/hero/pool-house.jpg')"></div>
+    <div class="hero__slide" style="background-image:url('assets/img/hero/bedroom.jpg')"></div>
+    <div class="hero__slide" style="background-image:url('assets/img/hero/pool-aerial.jpg')"></div>
+    <div class="hero__slide" style="background-image:url('assets/img/hero/rooftop.jpg')"></div>
   </div>
   <div class="hero__shade"></div>
   <div class="hero__content container">
@@ -142,17 +142,18 @@
 
     <!-- Superior -->
     <article class="villa villa--flip reveal" id="superior">
-      <div class="villa__media" data-carousel="superior"></div>
+      <div class="villa__media" data-carousel="superior-1"></div>
       <div class="villa__body">
         <span class="badge">Superior · 3 villa</span>
         <h3 class="h3" data-i18n="superior.name">Villa Superior</h3>
         <p class="villa__tag">“A refreshing stay surrounded by a sense of calm.”</p>
         <p data-i18n="superior.desc">Tiga villa bernuansa hangat dengan karakter warna berbeda — hijau sage, merah bata, dan biru. Kolam renang memanjang di samping ruang keluarga, kamar mandi marmer, dan balkon pribadi di lantai atas.</p>
-        <ul class="units">
-          <li><b>Superior 1</b><span>A refreshing stay surrounded by a sense of calm.</span></li>
-          <li><b>Superior 2</b><span>A cozy space for slow days and quiet moments.</span></li>
-          <li><b>Superior 3</b><span>A serene space to slow down and simply breathe.</span></li>
-        </ul>
+        <p class="units__hint" data-i18n="units.hint">Pilih unit untuk melihat fotonya:</p>
+        <div class="units" role="tablist" aria-label="Unit Superior">
+          <button type="button" role="tab" class="is-active" aria-selected="true" data-unit="superior-1"><span class="units__dot" style="background:#8fb79a"></span><b>Superior 1</b><span>A refreshing stay surrounded by a sense of calm.</span></button>
+          <button type="button" role="tab" aria-selected="false" data-unit="superior-2"><span class="units__dot" style="background:#9b3b3b"></span><b>Superior 2</b><span>A cozy space for slow days and quiet moments.</span></button>
+          <button type="button" role="tab" aria-selected="false" data-unit="superior-3"><span class="units__dot" style="background:#6f8fb3"></span><b>Superior 3</b><span>A serene space to slow down and simply breathe.</span></button>
+        </div>
         <ul class="villa__feats">
           <li data-i18n="feat.pool">Kolam renang pribadi</li>
           <li data-i18n="feat.balcony">Balkon pribadi</li>
@@ -197,9 +198,9 @@
         <h3 class="h3">Superior</h3>
         <p class="price-card__note" data-i18n="prices.superiorNote">3 villa tersedia</p>
         <dl>
-          <div><dt data-i18n="prices.weekday">Weekday</dt><dd data-only="600K" data-bf="750K">IDR 600K</dd></div>
-          <div><dt data-i18n="prices.weekend">Weekend</dt><dd data-only="750K" data-bf="900K">IDR 750K</dd></div>
-          <div><dt data-i18n="prices.long">Long Weekend</dt><dd data-only="950K" data-bf="1,100K">IDR 950K</dd></div>
+          <div><dt data-i18n="prices.weekday">Weekday</dt><dd data-only="600K" data-bf="800K">IDR 600K</dd></div>
+          <div><dt><span data-i18n="prices.weekend">Weekend</span><small data-i18n="prices.incl">Termasuk 2 extra bed</small></dt><dd data-only="900K" data-bf="1,100K">IDR 900K</dd></div>
+          <div><dt><span data-i18n="prices.long">Long Weekend</span><small data-i18n="prices.incl">Termasuk 2 extra bed</small></dt><dd data-only="1,100K" data-bf="1,300K">IDR 1,100K</dd></div>
         </dl>
         <a href="#booking" class="btn btn--outline" data-villa="Superior" data-i18n="prices.book">Pesan Superior</a>
       </div>
@@ -209,14 +210,18 @@
         <p class="price-card__note" data-i18n="prices.deluxeNote">1 villa tersedia</p>
         <dl>
           <div><dt data-i18n="prices.weekday">Weekday</dt><dd data-only="800K" data-bf="1,000K">IDR 800K</dd></div>
-          <div><dt data-i18n="prices.weekend">Weekend</dt><dd data-only="1,000K" data-bf="1,200K">IDR 1,000K</dd></div>
-          <div><dt data-i18n="prices.long">Long Weekend</dt><dd data-only="1,200K" data-bf="1,400K">IDR 1,200K</dd></div>
+          <div><dt><span data-i18n="prices.weekend">Weekend</span><small data-i18n="prices.incl">Termasuk 2 extra bed</small></dt><dd data-only="1,200K" data-bf="1,400K">IDR 1,200K</dd></div>
+          <div><dt><span data-i18n="prices.long">Long Weekend</span><small data-i18n="prices.incl">Termasuk 2 extra bed</small></dt><dd data-only="1,400K" data-bf="1,600K">IDR 1,400K</dd></div>
         </dl>
         <a href="#booking" class="btn btn--leaf" data-villa="Deluxe" data-i18n="prices.bookDeluxe">Pesan Deluxe</a>
       </div>
     </div>
+    <ul class="price-extras reveal">
+      <li><strong>+ IDR 200K</strong><span data-i18n="prices.bfNote">Paket 4 breakfast sets, berlaku untuk semua villa</span></li>
+      <li><strong>IDR 75K</strong><span data-i18n="prices.extraBed">Extra bed tambahan</span></li>
+    </ul>
     <p class="prices__fine reveal">
-      <span data-i18n="prices.fine">*Harga dapat berubah sewaktu-waktu. Paket breakfast berisi 4 set sarapan.</span>
+      <span data-i18n="prices.fine">*Harga tidak mengikat dan dapat berubah sewaktu-waktu.</span>
       <a href="assets/pricelist-relung-villa.pdf" target="_blank" rel="noopener" data-i18n="prices.pdf">Unduh pricelist (PDF)</a>
     </p>
   </div>
@@ -231,7 +236,9 @@
       <div class="toggle" role="tablist" aria-label="Filter galeri">
         <button type="button" class="is-active" data-filter="all" data-i18n="gal.all">Semua</button>
         <button type="button" data-filter="deluxe">Deluxe</button>
-        <button type="button" data-filter="superior">Superior</button>
+        <button type="button" data-filter="superior-1">Superior 1</button>
+        <button type="button" data-filter="superior-2">Superior 2</button>
+        <button type="button" data-filter="superior-3">Superior 3</button>
       </div>
     </header>
     <div class="gal-grid" id="galGrid"></div>

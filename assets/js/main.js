@@ -6,45 +6,70 @@
   var lang = "id";
 
   /* ---------------- Data ---------------- */
+  // Foto katalog per villa — folder: assets/img/<villa>/<nama>.jpg
+  var VILLA_NAMES = { "deluxe": "Deluxe", "superior-1": "Superior 1", "superior-2": "Superior 2", "superior-3": "Superior 3" };
   var PHOTOS = {
-    deluxe: [
+    "deluxe": [
       ["pool-house", "Kolam renang pribadi & fasad villa", "Private pool & villa facade"],
       ["living-wide", "Ruang keluarga dengan void tinggi", "Double-height living room"],
       ["dining", "Meja makan & dapur", "Dining table & kitchen"],
-      ["pool-aerial", "Kolam renang dari lantai atas", "The pool from upstairs"],
-      ["loft", "Kamar tidur lantai 2", "Upstairs bedroom"],
-      ["living", "Ruang santai & tangga", "Lounge & staircase"],
+      ["living", "Ruang keluarga & tangga", "Living room & staircase"],
       ["lounge", "Sudut santai dengan jendela tinggi", "Lounge with tall windows"],
-      ["living-above", "Ruang keluarga dari mezanin", "Living room from the mezzanine"],
-      ["bedroom-loft", "Kamar tidur menghadap void", "Bedroom overlooking the void"],
-      ["rooftop", "Rooftop terrace dikelilingi pohon kelapa", "Rooftop terrace among the palms"],
-      ["balcony", "Balkon lantai 2", "Upstairs balcony"],
-      ["pool", "Kolam renang & pelampung flamingo", "Pool with the flamingo float"],
+      ["pool-aerial", "Kolam renang dari lantai atas", "The pool from upstairs"],
+      ["bedroom", "Kamar tidur utama", "Main bedroom"],
+      ["bedroom-loft", "Kamar tidur A-frame lantai 2", "Upstairs A-frame bedroom"],
       ["bathroom", "Kamar mandi dengan rain shower", "Bathroom with rain shower"],
-      ["shower", "Kamar mandi lantai 1", "Ground-floor bathroom"],
-      ["garden-path", "Taman samping", "Side garden"],
-      ["garden-side", "Jalan setapak taman", "Garden walkway"]
+      ["rooftop-view", "Pemandangan dari rooftop", "View from the rooftop"],
+      ["rooftop", "Rooftop terrace dikelilingi pohon kelapa", "Rooftop terrace among the palms"],
+      ["garden", "Taman samping", "Side garden"]
     ],
-    superior: [
-      ["bedroom", "Kamar tidur A-frame dengan pemandangan", "A-frame bedroom with a view"],
-      ["living", "Ruang keluarga Superior", "Superior living room"],
-      ["pool-flamingo", "Kolam renang pribadi memanjang", "Private lap-style pool"],
-      ["dining-stairs", "Dapur, meja makan & tangga", "Kitchen, dining & stairs"],
-      ["living-2", "Ruang keluarga menghadap kolam", "Living room facing the pool"],
-      ["dining", "Ruang makan & TV", "Dining & TV area"],
+    "superior-1": [
+      ["pool", "Kolam renang pribadi memanjang", "Private lap-style pool"],
+      ["living", "Ruang keluarga bernuansa sage", "Sage-green living room"],
+      ["lounge", "Sofa santai & tangga", "Lounge sofa & stairs"],
+      ["dining", "Dapur & meja makan", "Kitchen & dining table"],
+      ["bedroom", "Kamar tidur utama", "Main bedroom"],
+      ["bedroom-sofa", "Kamar tidur A-frame dengan sofa bed", "A-frame bedroom with sofa bed"],
+      ["loft", "Kamar tidur di lantai 2", "Upstairs bedroom"],
       ["loft-above", "Pemandangan dari lantai 2", "View from the upper floor"],
       ["balcony", "Balkon pribadi", "Private balcony"],
-      ["pool", "Kolam renang & daybed", "Pool & daybed"],
       ["bathroom", "Kamar mandi marmer", "Marble bathroom"],
       ["bathroom-2", "Wastafel & area mandi", "Vanity & shower area"],
-      ["shower", "Shower dengan air panas", "Hot-water shower"],
-      ["shower-2", "Kamar mandi lantai 1", "Ground-floor bathroom"]
+      ["tv", "Area TV", "TV corner"]
+    ],
+    "superior-2": [
+      ["pool", "Kolam renang pribadi memanjang", "Private lap-style pool"],
+      ["living", "Ruang keluarga menghadap kolam", "Living room facing the pool"],
+      ["lounge", "Sofa santai & tangga bata", "Lounge & brick staircase"],
+      ["living-2", "Ruang keluarga & TV", "Living room & TV"],
+      ["kitchen", "Dapur lengkap", "Fully equipped kitchen"],
+      ["bedroom", "Kamar tidur utama", "Main bedroom"],
+      ["bedroom-sofa", "Kamar tidur A-frame dengan sofa bed", "A-frame bedroom with sofa bed"],
+      ["window-view", "Jendela A-frame ke arah pepohonan", "A-frame window to the trees"],
+      ["bedroom-balcony", "Kamar tidur dengan akses balkon", "Bedroom opening to the balcony"],
+      ["balcony", "Balkon pribadi", "Private balcony"],
+      ["bathroom", "Kamar mandi lantai 2", "Upstairs bathroom"],
+      ["bathroom-2", "Kamar mandi terrazzo", "Terrazzo bathroom"]
+    ],
+    "superior-3": [
+      ["pool", "Kolam renang pribadi memanjang", "Private lap-style pool"],
+      ["living", "Ruang keluarga bernuansa biru", "Blue-toned living room"],
+      ["lounge", "Sofa santai & tangga", "Lounge sofa & stairs"],
+      ["tv", "Area TV", "TV corner"],
+      ["kitchen", "Dapur lengkap", "Fully equipped kitchen"],
+      ["bedroom", "Kamar tidur utama", "Main bedroom"],
+      ["bedroom-sofa", "Kamar tidur A-frame dengan sofa bed", "A-frame bedroom with sofa bed"],
+      ["bedroom-loft", "Kamar tidur di lantai 2", "Upstairs bedroom"],
+      ["balcony", "Balkon pribadi", "Private balcony"],
+      ["balcony-2", "Sudut balkon", "Balcony corner"],
+      ["bathroom", "Kamar mandi lantai 2", "Upstairs bathroom"],
+      ["bathroom-2", "Kamar mandi terrazzo", "Terrazzo bathroom"]
     ]
   };
 
   // 3 fasilitas utama — tampil sebagai kartu foto
   var FAC_HIGHLIGHTS = [
-    ["superior/pool-flamingo", "Kolam renang pribadi", "Private swimming pool", "Di setiap villa, hanya untuk Anda", "In every villa, just for you"],
+    ["superior-1/pool", "Kolam renang pribadi", "Private swimming pool", "Di setiap villa, hanya untuk Anda", "In every villa, just for you"],
     ["deluxe/rooftop", "View alam & udara sejuk", "Nature views & cool air", "Pagi yang adem di lereng Merapi", "Cool mornings on Merapi's slopes"],
     ["deluxe/living-wide", "Ramah keluarga & anak", "Family & kid friendly", "Ruang luas untuk kumpul bersama", "Plenty of room to gather"]
   ];
@@ -162,12 +187,15 @@
   lb.addEventListener("touchend", function (e) { var dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) lbStep(dx < 0 ? 1 : -1); });
 
   function photoList(type) {
-    return PHOTOS[type].map(function (p) { return { src: img(type, p[0]), cap: lang === "en" ? p[2] : p[1] }; });
+    return PHOTOS[type].map(function (p) {
+      return { src: img(type, p[0]), name: p[0], cap: VILLA_NAMES[type] + " · " + (lang === "en" ? p[2] : p[1]) };
+    });
   }
 
   /* ---------------- Villa carousels ---------------- */
-  function buildCarousels() {
-    $$("[data-carousel]").forEach(function (box) {
+  function buildCarousels() { $$("[data-carousel]").forEach(buildCarousel); }
+  function buildCarousel(box) {
+    {
       var type = box.dataset.carousel, list = photoList(type), idx = box._idx || 0;
       box.innerHTML =
         '<div class="carousel"><div class="carousel__track">' +
@@ -194,14 +222,24 @@
       track.ontouchstart = function (e) { sx = e.touches[0].clientX; };
       track.ontouchend = function (e) { var dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 40) go(idx + (dx < 0 ? 1 : -1)); };
       go(idx);
-    });
+    }
   }
+
+  // Superior 1/2/3 — tombol ganti foto per unit
+  $$("[data-unit]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var box = $('[data-carousel^="superior"]');
+      box.dataset.carousel = b.dataset.unit; box._idx = 0;
+      $$("[data-unit]").forEach(function (x) { var on = x === b; x.classList.toggle("is-active", on); x.setAttribute("aria-selected", String(on)); });
+      buildCarousel(box);
+    });
+  });
 
   /* ---------------- Facilities ---------------- */
   function renderFacilities() {
     var en = lang === "en";
     $("#facHighlights").innerHTML = FAC_HIGHLIGHTS.map(function (h) {
-      return '<figure class="fac-card"><img src="assets/img/' + h[0].replace("/", "/thumb/") + '.jpg" alt="" loading="lazy">' +
+      return '<figure class="fac-card"><img src="assets/img/' + h[0] + '.jpg" alt="" loading="lazy">' +
         "<figcaption><strong>" + (en ? h[2] : h[1]) + "</strong><span>" + (en ? h[4] : h[3]) + "</span></figcaption></figure>";
     }).join("");
     $("#facGroups").innerHTML = FAC_GROUPS.map(function (g) {
@@ -223,16 +261,16 @@
   var galFilter = "all";
   function renderGallery() {
     var all = [];
-    var d = photoList("deluxe"), s = photoList("superior");
-    // interleave for a nicer mix
-    for (var i = 0; i < Math.max(d.length, s.length); i++) {
-      if (d[i]) all.push({ type: "deluxe", p: d[i], name: PHOTOS.deluxe[i][0] });
-      if (s[i]) all.push({ type: "superior", p: s[i], name: PHOTOS.superior[i][0] });
+    var types = Object.keys(PHOTOS);
+    var lists = types.map(photoList);
+    // selang-seling antar villa supaya galeri lebih bervariasi
+    for (var i = 0; i < 12; i++) {
+      lists.forEach(function (l, j) { if (l[i]) all.push({ type: types[j], p: l[i] }); });
     }
     var grid = $("#galGrid");
     grid.innerHTML = all.map(function (it, i) {
       return '<figure class="gal-item" data-type="' + it.type + '" data-i="' + i + '">' +
-        '<img src="' + img(it.type, it.name, true) + '" alt="' + it.p.cap + '" loading="lazy" width="800" height="600">' +
+        '<img src="' + it.p.src + '" alt="' + it.p.cap + '" loading="lazy" width="472" height="354">' +
         "<figcaption>" + it.p.cap + "</figcaption></figure>";
     }).join("");
     grid._all = all;

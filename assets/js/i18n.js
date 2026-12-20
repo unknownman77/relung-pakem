@@ -36,7 +36,9 @@ window.RELUNG_I18N = {
     "prices.superiorNote": "3 villa tersedia", "prices.deluxeNote": "1 villa tersedia", "prices.ribbon": "Paling luas",
     "prices.weekday": "Weekday", "prices.weekend": "Weekend", "prices.long": "Long Weekend",
     "prices.book": "Pesan Superior", "prices.bookDeluxe": "Pesan Deluxe",
-    "prices.fine": "*Harga dapat berubah sewaktu-waktu. Paket breakfast berisi 4 set sarapan.",
+    "prices.fine": "*Harga tidak mengikat dan dapat berubah sewaktu-waktu.",
+    "prices.incl": "Termasuk 2 extra bed", "prices.bfNote": "Paket 4 breakfast sets, berlaku untuk semua villa", "prices.extraBed": "Extra bed tambahan",
+    "units.hint": "Pilih unit untuk melihat fotonya:",
     "prices.pdf": "Unduh pricelist (PDF)",
 
     "gal.eyebrow": "Galeri", "gal.title": "Intip suasana Relung", "gal.all": "Semua",
@@ -112,7 +114,9 @@ window.RELUNG_I18N = {
     "prices.superiorNote": "3 villas available", "prices.deluxeNote": "1 villa available", "prices.ribbon": "Most spacious",
     "prices.weekday": "Weekday", "prices.weekend": "Weekend", "prices.long": "Long Weekend",
     "prices.book": "Book Superior", "prices.bookDeluxe": "Book Deluxe",
-    "prices.fine": "*All prices are subject to change. Breakfast package includes 4 breakfast sets.",
+    "prices.fine": "*Prices are non-binding and subject to change.",
+    "prices.incl": "Includes 2 extra beds", "prices.bfNote": "4 breakfast sets, available for every villa", "prices.extraBed": "Additional extra bed",
+    "units.hint": "Choose a unit to see its photos:",
     "prices.pdf": "Download price list (PDF)",
 
     "gal.eyebrow": "Gallery", "gal.title": "A glimpse of Relung", "gal.all": "All",
